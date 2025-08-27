@@ -1,0 +1,59 @@
+
+
+body{
+
+    background-color: rgb(250, 240, 220);
+}
+
+
+p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    font-style: normal;
+}
+
+h1{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(0, 0, 0);
+    text-shadow: 3px 4px 3px rgb(224, 224, 221);
+}
+
+h2{
+
+
+    text-shadow: 3px 1px 15px rgb(172, 172, 172);
+}
+
+.centro{
+    text-align: center;
+}
+
+
+
+.botao{
+
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.5s;
+    
+}
+
+.botao:hover{
+
+    background-color: rgb(0, 0, 75);
+
+}
+
+
+
+
+.centro{
+
+
+
+}
+
